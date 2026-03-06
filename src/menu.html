@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu - Get Pizza</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&display=swap");
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-white text-gray-800 antialiased overflow-x-hidden flex flex-col min-h-screen"
+  >
+    <header
+      class="bg-white relative z-20 w-full border-b border-gray-50 md:border-none"
+    >
+      <div
+        class="max-w-6xl mx-auto flex flex-wrap justify-between items-center px-6 py-4"
+      >
+        <a href="index.html">
+          <img
+            src="../img/LOGO.png"
+            alt="Get Pizza Logo"
+            class="h-8 md:h-10 cursor-pointer"
+          />
+        </a>
+
+        <button
+          id="mobile-menu-btn"
+          class="focus:outline-none md:hidden cursor-pointer text-[#be3b21]"
+        >
+          <svg
+            class="w-7 h-7"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            ></path>
+          </svg>
+        </button>
+
+        <nav
+          id="main-menu"
+          class="hidden absolute top-full left-0 w-full bg-white px-6 pb-4 shadow-md border-b border-gray-100 z-10 md:block md:static md:w-auto md:bg-transparent md:p-0 md:shadow-none md:border-none"
+        >
+          <ul
+            class="flex flex-col gap-3 font-semibold text-sm uppercase tracking-wide text-gray-800 md:flex-row md:gap-8 md:text-[11px]"
+          >
+            <li>
+              <a
+                href="index.html"
+                class="block py-2 border-b border-gray-50 md:py-0 md:border-none hover:opacity-70 transition cursor-pointer"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="about.html"
+                class="block py-2 border-b border-gray-50 md:py-0 md:border-none hover:opacity-70 transition cursor-pointer"
+                >About</a
+              >
+            </li>
+            <li>
+              <a
+                href="menu.html"
+                class="block py-2 border-b border-gray-50 md:py-0 md:border-none text-[#be3b21] transition cursor-pointer"
+                >Menu</a
+              >
+            </li>
+            <li>
+              <a
+                href="contact.html"
+                class="block py-2 md:py-0 hover:opacity-70 transition cursor-pointer"
+                >Contacts</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <nav
+      id="mobile-menu"
+      class="hidden bg-white px-6 pb-4 border-b border-gray-100 absolute w-full z-10 shadow-md"
+    >
+      <ul
+        class="flex flex-col gap-3 font-semibold text-sm uppercase tracking-wide text-gray-800"
+      >
+        <li>
+          <a
+            href="index.html"
+            class="block py-2 border-b border-gray-50 cursor-pointer"
+            >Home</a
+          >
+        </li>
+        <li>
+          <a
+            href="about.html"
+            class="block py-2 border-b border-gray-50 cursor-pointer"
+            >About</a
+          >
+        </li>
+        <li>
+          <a
+            href="menu.html"
+            class="block py-2 border-b border-gray-50 cursor-pointer text-[#be3b21]"
+            >Menu</a
+          >
+        </li>
+        <li>
+          <a href="contact.html" class="block py-2 cursor-pointer">Contacts</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div
+      class="bg-white border-t border-b border-gray-100 py-2 px-4 flex items-center justify-center text-center w-full"
+    >
+      <i class="fa-solid fa-bullhorn text-[#be3b21] text-[10px] mr-2"></i>
+      <p
+        class="text-[9px] md:text-[10px] font-bold uppercase leading-tight text-[#be3b21]"
+      >
+        This website provides information about our store. Online transactions
+        are coming soon.
+      </p>
+    </div>
+
+    <section
+      class="relative w-full h-[400px] md:h-[600px] bg-black flex items-center justify-center overflow-hidden"
+    >
+      <img
+        src="../IMG/menubanner.jpg"
+        alt="Fresh Pizza Background"
+        class="absolute inset-0 w-full h-full object-cover opacity-50"
+      />
+      <div class="relative z-10 text-center px-4">
+        <h1
+          class="text-white text-3xl md:text-[50px] font-black uppercase tracking-wide leading-[1.1] drop-shadow-xl"
+        >
+          ALWAYS FRESH & READY<br />TO BE SERVED.
+        </h1>
+      </div>
+    </section>
+
+    <section class="w-full py-16 md:py-24 flex-grow bg-[#24364a]">
+      <div class="max-w-[1000px] mx-auto px-6 flex flex-col items-center">
+        <div class="w-full flex justify-center mb-16 overflow-x-auto pb-2">
+          <div
+            class="bg-[#F2A93B] rounded-full inline-flex items-center justify-center px-8 py-3 md:py-4 text-[12px] md:text-[13px] font-bold uppercase gap-6 md:gap-10 shadow-lg min-w-max"
+          >
+            <button
+              data-category="pizza"
+              class="category-btn text-[#BE3B21] transition-colors cursor-pointer"
+            >
+              PIZZA
+            </button>
+            <span class="w-px h-4 bg-white/60"></span>
+            <button
+              data-category="burger"
+              class="category-btn text-[#24364A] hover:text-[#BE3B21] transition-colors cursor-pointer"
+            >
+              BURGER
+            </button>
+            <span class="w-px h-4 bg-white/60"></span>
+            <button
+              data-category="chicken"
+              class="category-btn text-[#24364A] hover:text-[#BE3B21] transition-colors cursor-pointer"
+            >
+              CHICKEN
+            </button>
+            <span class="w-px h-4 bg-white/60"></span>
+            <button
+              data-category="drinks"
+              class="category-btn text-[#24364A] hover:text-[#BE3B21] transition-colors cursor-pointer"
+            >
+              DRINKS
+            </button>
+            <span class="w-px h-4 bg-white/60"></span>
+            <button
+              data-category="cake"
+              class="category-btn text-[#24364A] hover:text-[#BE3B21] transition-colors cursor-pointer"
+            >
+              CAKE
+            </button>
+          </div>
+        </div>
+        <div
+          id="menu-items-container"
+          class="flex flex-wrap justify-center gap-4 md:gap-6 w-full max-w-4xl"
+        ></div>
+      </div>
+    </section>
+
+    <section class="w-full relative overflow-hidden flex bg-[#be3b21]">
+      <div
+        class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-center w-full relative z-10 py-12 md:py-0"
+      >
+        <div class="hidden md:flex items-end self-end mr-10 h-full pt-10">
+          <img
+            src="../img/chef.png"
+            alt="Chef pointing"
+            class="h-[180px] object-contain drop-shadow-xl"
+          />
+        </div>
+        <div
+          class="text-center md:text-left text-white px-6 md:py-20 flex flex-col justify-center"
+        >
+          <h2
+            class="text-[20px] md:text-[24px] font-black uppercase mb-1 tracking-wide"
+          >
+            LET'S CONNECT
+          </h2>
+          <p class="text-[12px] md:text-[13px] mb-6 font-medium">
+            and get a 10% off bill offers and invites
+          </p>
+          <form class="flex flex-col sm:flex-row gap-2 w-full max-w-md">
+            <input
+              type="email"
+              placeholder="YOUR EMAIL ADDRESS"
+              class="px-5 py-3 rounded-[3px] text-gray-800 w-full sm:w-64 text-[11px] font-medium focus:outline-none"
+            />
+            <button
+              type="submit"
+              class="bg-[#f2a93b] text-gray-900 font-bold uppercase text-[11px] px-6 py-3 rounded-[3px] hover:brightness-110 transition-all tracking-wide cursor-pointer"
+            >
+              SUBSCRIBE
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-white py-12 md:py-16 px-6 w-full">
+      <div class="max-w-4xl mx-auto flex flex-col items-center text-center">
+        <img
+          src="../img/LOGO.png"
+          alt="Get Pizza Logo"
+          class="h-10 md:h-12 mb-10"
+        />
+        <div
+          class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-16 text-[12px] text-gray-800 w-full"
+        >
+          <div class="flex flex-col items-center">
+            <h4 class="font-black uppercase mb-3 text-[13px]">ADDRESS</h4>
+            <p class="leading-relaxed font-medium">
+              570 8th Ave, New York, NY<br />10018 United States
+            </p>
+          </div>
+          <div class="flex flex-col items-center">
+            <h4 class="font-black uppercase mb-3 text-[13px]">BOOK A TABLE</h4>
+            <p class="leading-relaxed font-medium">
+              Dogfood Och Sliders Foodtruck.<br />Under Om Oss Kan Ni Lasa
+            </p>
+          </div>
+          <div class="flex flex-col items-center">
+            <h4 class="font-black uppercase mb-3 text-[13px]">OPENING HOURS</h4>
+            <p class="leading-relaxed font-medium">
+              Monday – Friday<br />10.00 AM – 11.00 PM
+            </p>
+          </div>
+        </div>
+        <p class="mt-12 font-bold text-[13px] tracking-wider text-[#be3b21]">
+          0123456987
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // --- CONDENSED MENU DATA ---
+        const menuData = {
+          pizza: Array(6).fill({
+            name: "BBQ PIZZA",
+            price: "$25.00",
+            rating: "★★★★★",
+            image: "../img/bbq pizza.png",
+          }),
+          burger: [
+            {
+              name: "CHEESE BURGER",
+              price: "$15.00",
+              rating: "★★★★★",
+              image: "../img/CHEESE BURGER.png",
+            },
+            {
+              name: "DOUBLE BURGER",
+              price: "$18.00",
+              rating: "★★★★★",
+              image: "../img/CHEESE BURGER.png",
+            },
+          ],
+          chicken: [
+            {
+              name: "FRIED CHICKEN",
+              price: "$45.00",
+              rating: "★★★★★",
+              image: "../img/CHICKEN WITH BREAD.png",
+            },
+            {
+              name: "SPICY CHICKEN",
+              price: "$48.00",
+              rating: "★★★★★",
+              image: "../img/CHICKEN WITH BREAD.png",
+            },
+          ],
+          drinks: [
+            {
+              name: "ORANGE DRINK",
+              price: "$10.00",
+              rating: "★★★★★",
+              image: "../img/ORANGE DRINK.png",
+            },
+            {
+              name: "LEMON DRINK",
+              price: "$12.00",
+              rating: "★★★★★",
+              image: "../img/ORANGE DRINK.png",
+            },
+          ],
+          cake: [
+            {
+              name: "MUFFIN CAKE",
+              price: "$23.00",
+              rating: "★★★★★",
+              image: "../img/MUFFIN-CAKE.png",
+            },
+            {
+              name: "CHOCO CAKE",
+              price: "$25.00",
+              rating: "★★★★★",
+              image: "../img/MUFFIN-CAKE.png",
+            },
+          ],
+        };
+
+        const categoryBtns = document.querySelectorAll(".category-btn");
+        const menuContainer = document.getElementById("menu-items-container");
+
+        function renderMenuItems(category) {
+          const items = menuData[category];
+          if (!items) return;
+
+          menuContainer.innerHTML = items
+            .map(
+              (item) => `
+            <div class="w-[calc(50%-8px)] md:w-[260px] border border-white/30 rounded-[6px] p-4 md:p-6 flex flex-col items-center text-center transition hover:bg-white/5 bg-transparent">
+              <div class="w-[80px] h-[80px] md:w-[100px] md:h-[100px] rounded-full border-2 border-[#F2A93B] p-0.5 flex items-center justify-center mb-4 md:mb-5">
+                <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover rounded-full shadow-md" />
+              </div>
+              <h3 class="font-bold text-[12px] md:text-[14px] uppercase mb-1 text-white tracking-wide">${item.name}</h3>
+              <p class="text-[12px] md:text-[13px] font-semibold text-white mb-1">${item.price}</p>
+              <div class="text-[#F2A93B] text-[10px] md:text-[12px] tracking-widest mb-4 md:mb-6">${item.rating}</div>
+              <a href="#" class="border border-white/60 text-white text-[10px] md:text-[11px] font-medium px-4 md:px-6 py-1.5 rounded-[3px] transition-colors hover:bg-white/10 mt-auto">Read more</a>
+            </div>
+          `,
+            )
+            .join("");
+        }
+
+        categoryBtns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            categoryBtns.forEach((b) => {
+              b.classList.replace("text-[#BE3B21]", "text-[#24364A]");
+            });
+            btn.classList.replace("text-[#24364A]", "text-[#BE3B21]");
+            renderMenuItems(btn.getAttribute("data-category"));
+          });
+        });
+
+        renderMenuItems("pizza");
+
+        const menuBtn = document.getElementById("mobile-menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+        if (menuBtn && mobileMenu) {
+          menuBtn.addEventListener("click", () =>
+            mobileMenu.classList.toggle("hidden"),
+          );
+        }
+      });
+    </script>
+  </body>
+</html>

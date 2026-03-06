@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About - AALA</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&display=swap");
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+      .accordion-content {
+        transition: max-height 0.3s ease-out;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-gray-800 antialiased overflow-x-hidden">
+    <header
+      class="bg-white relative z-20 w-full border-b border-gray-50 md:border-none"
+    >
+      <div
+        class="max-w-6xl mx-auto flex justify-between items-center px-6 py-4"
+      >
+        <a href="index.html"
+          ><img
+            src="../img/LOGO.png"
+            alt="Get Pizza Logo"
+            class="h-8 md:h-10 cursor-pointer"
+        /></a>
+        <nav
+          class="hidden md:flex gap-8 font-semibold text-[11px] uppercase tracking-wide text-gray-800"
+        >
+          <a
+            href="index.html"
+            class="hover:opacity-70 transition cursor-pointer"
+            >Home</a
+          >
+          <a href="about.html" class="text-[#be3b21] transition cursor-pointer"
+            >About</a
+          >
+          <a href="menu.html" class="hover:opacity-70 transition cursor-pointer"
+            >Menu</a
+          >
+          <a
+            href="contact.html"
+            class="hover:opacity-70 transition cursor-pointer"
+            >Contacts</a
+          >
+        </nav>
+        <button
+          id="mobile-menu-btn"
+          class="focus:outline-none md:hidden cursor-pointer text-[#be3b21]"
+        >
+          <svg
+            class="w-7 h-7"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            ></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <nav
+      id="mobile-menu"
+      class="hidden bg-white px-6 pb-4 border-b border-gray-100 absolute w-full z-10 shadow-md"
+    >
+      <ul
+        class="flex flex-col gap-3 font-semibold text-sm uppercase tracking-wide text-[#be3b21]"
+      >
+        <li>
+          <a
+            href="index.html"
+            class="block py-2 border-b border-gray-50 cursor-pointer text-gray-800"
+            >Home</a
+          >
+        </li>
+        <li>
+          <a
+            href="about.html"
+            class="block py-2 border-b border-gray-50 cursor-pointer"
+            >About</a
+          >
+        </li>
+        <li>
+          <a
+            href="menu.html"
+            class="block py-2 border-b border-gray-50 cursor-pointer text-gray-800"
+            >Menu</a
+          >
+        </li>
+        <li>
+          <a href="contact.html" class="block py-2 cursor-pointer text-gray-800"
+            >Contacts</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <div
+      class="bg-white border-y border-gray-100 py-2 px-4 flex items-center justify-center text-center w-full"
+    >
+      <svg
+        class="w-4 h-4 mr-2 flex-shrink-0 text-[#be3b21]"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"
+        ></path>
+      </svg>
+      <p
+        class="text-[9px] md:text-[10px] font-bold uppercase leading-tight text-[#be3b21]"
+      >
+        This website provides information about our store. Online transactions
+        are coming soon.
+      </p>
+    </div>
+
+    <section
+      class="max-w-5xl mx-auto px-6 py-12 md:py-20 flex flex-col md:flex-row items-center gap-10 lg:gap-16"
+    >
+      <div class="w-full md:w-1/2">
+        <div
+          class="w-full rounded-[10px] overflow-hidden shadow-xl bg-black aspect-video"
+        >
+          <iframe
+            class="w-full h-full"
+            src="https://www.youtube.com/embed/Y6MHE0-CQAs?si=RlFO6G3bjHTHHMPM"
+            title="YouTube video player"
+            frameborder="0"
+            allow="
+              accelerometer;
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              gyroscope;
+              picture-in-picture;
+              web-share;
+            "
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 text-center md:text-left">
+        <h2
+          class="text-3xl md:text-[38px] font-black text-[#BE3B21] uppercase leading-[1.1] mb-5 tracking-tight"
+        >
+          SERVING GET PIZZAS<br />BY THE SLICE SINCE 1985
+        </h2>
+        <p
+          class="text-[12px] md:text-sm text-gray-700 leading-relaxed max-w-sm mx-auto md:mx-0 font-medium"
+        >
+          We would like to take this opportunity to welcome you at our Pizza
+          House. We are offering a warm, friendly atmosphere to share a meal
+          with family and friends at any time of the day or evening.
+        </p>
+      </div>
+    </section>
+
+    <section class="max-w-5xl mx-auto px-6 pb-16 md:pb-24">
+      <h2
+        class="text-2xl md:text-3xl font-black text-black uppercase text-center mb-10 md:mb-12"
+      >
+        Our Story
+      </h2>
+      <div class="flex flex-col md:flex-row gap-8 lg:gap-14 items-start">
+        <div class="w-full md:w-[45%] flex flex-col gap-3">
+          <div class="rounded-[4px] shadow-sm overflow-hidden bg-white">
+            <button
+              class="accordion-btn w-full text-white bg-[#be3b21] px-5 py-3.5 flex justify-between items-center transition hover:brightness-110"
+            >
+              <span class="font-bold text-[13px] uppercase tracking-wide"
+                >1985</span
+              ><i class="fas fa-chevron-up text-sm"></i>
+            </button>
+            <div
+              class="accordion-content px-5 py-4 text-[12px] text-gray-600 font-medium leading-relaxed bg-gray-50 border border-t-0 border-gray-100"
+            >
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam.
+            </div>
+          </div>
+          <div class="rounded-[4px] shadow-sm overflow-hidden bg-white">
+            <button
+              class="accordion-btn w-full text-white bg-[#be3b21] px-5 py-3.5 flex justify-between items-center transition hover:brightness-110"
+            >
+              <span class="font-bold text-[13px] uppercase tracking-wide"
+                >1990</span
+              ><i class="fas fa-chevron-down text-sm"></i>
+            </button>
+            <div
+              class="accordion-content hidden px-5 py-4 text-[12px] text-gray-600 font-medium leading-relaxed bg-gray-50 border border-t-0 border-gray-100"
+            >
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque
+              nisl eros, pulvinar facilisis justo mollis, auctor consequat urna.
+            </div>
+          </div>
+          <div class="rounded-[4px] shadow-sm overflow-hidden bg-white">
+            <button
+              class="accordion-btn w-full text-white bg-[#be3b21] px-5 py-3.5 flex justify-between items-center transition hover:brightness-110"
+            >
+              <span class="font-bold text-[13px] uppercase tracking-wide"
+                >2000</span
+              ><i class="fas fa-chevron-down text-sm"></i>
+            </button>
+            <div
+              class="accordion-content hidden px-5 py-4 text-[12px] text-gray-600 font-medium leading-relaxed bg-gray-50 border border-t-0 border-gray-100"
+            >
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vel
+              metus vel magna pretium congue.
+            </div>
+          </div>
+          <div class="rounded-[4px] shadow-sm overflow-hidden bg-white">
+            <button
+              class="accordion-btn w-full text-white bg-[#be3b21] px-5 py-3.5 flex justify-between items-center transition hover:brightness-110"
+            >
+              <span class="font-bold text-[13px] uppercase tracking-wide"
+                >2010</span
+              ><i class="fas fa-chevron-down text-sm"></i>
+            </button>
+            <div
+              class="accordion-content hidden px-5 py-4 text-[12px] text-gray-600 font-medium leading-relaxed bg-gray-50 border border-t-0 border-gray-100"
+            >
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam
+              erat volutpat. Praesent id in dui posuere convallis.
+            </div>
+          </div>
+          <div class="rounded-[4px] shadow-sm overflow-hidden bg-white">
+            <button
+              class="accordion-btn w-full text-white bg-[#be3b21] px-5 py-3.5 flex justify-between items-center transition hover:brightness-110"
+            >
+              <span class="font-bold text-[13px] uppercase tracking-wide"
+                >2021</span
+              ><i class="fas fa-chevron-down text-sm"></i>
+            </button>
+            <div
+              class="accordion-content hidden px-5 py-4 text-[12px] text-gray-600 font-medium leading-relaxed bg-gray-50 border border-t-0 border-gray-100"
+            >
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam
+              erat volutpat. Praesent id in dui posuere convallis.
+            </div>
+          </div>
+        </div>
+        <div class="w-full md:w-[55%]">
+          <img
+            src="../img/meeting.png"
+            alt="People eating pizza"
+            class="w-full h-[320px] md:h-[350px] object-cover rounded-[16px] shadow-md"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="text-white py-16 px-4 w-full md:py-24 bg-[#24364a]">
+      <div class="max-w-5xl mx-auto flex flex-col items-center">
+        <h2
+          class="text-xl md:text-[26px] font-black uppercase text-center mb-10 text-white tracking-wide"
+        >
+          WE OFFER PEOPLE BEST WAY TO EAT BEST FOOD
+        </h2>
+
+        <div
+          class="flex items-center justify-center gap-3 md:gap-6 mb-12 w-full overflow-x-auto pb-2"
+          id="category-container"
+        >
+          <div
+            data-category="pizza"
+            class="category-btn w-14 h-14 md:w-20 md:h-20 rounded-full border-[2px] border-transparent flex items-center justify-center flex-shrink-0 cursor-pointer hover:scale-105 transition-all"
+          >
+            <div
+              class="w-12 h-12 md:w-16 md:h-16 bg-white rounded-full flex items-center justify-center hover:bg-gray-100"
+            >
+              <img
+                src="../img/pizzaa.png"
+                alt="Pizza"
+                class="w-7 h-7 md:w-9 md:h-9 object-contain"
+              />
+            </div>
+          </div>
+          <div
+            data-category="burger"
+            class="category-btn w-14 h-14 md:w-20 md:h-20 rounded-full border-[2px] border-transparent flex items-center justify-center flex-shrink-0 cursor-pointer hover:scale-105 transition-all"
+          >
+            <div
+              class="w-12 h-12 md:w-16 md:h-16 bg-white rounded-full flex items-center justify-center hover:bg-gray-100"
+            >
+              <img
+                src="../img/burger.png"
+                alt="Burger"
+                class="w-7 h-7 md:w-9 md:h-9 object-contain"
+              />
+            </div>
+          </div>
+          <div
+            data-category="chicken"
+            class="category-btn w-14 h-14 md:w-20 md:h-20 rounded-full border-[2px] border-transparent flex items-center justify-center flex-shrink-0 cursor-pointer hover:scale-105 transition-all"
+          >
+            <div
+              class="w-12 h-12 md:w-16 md:h-16 bg-white rounded-full flex items-center justify-center hover:bg-gray-100"
+            >
+              <img
+                src="../img/chicken.png"
+                alt="Chicken"
+                class="w-7 h-7 md:w-9 md:h-9 object-contain"
+              />
+            </div>
+          </div>
+          <div
+            data-category="drinks"
+            class="category-btn w-14 h-14 md:w-20 md:h-20 rounded-full border-[2px] border-transparent flex items-center justify-center flex-shrink-0 cursor-pointer hover:scale-105 transition-all"
+          >
+            <div
+              class="w-12 h-12 md:w-16 md:h-16 bg-white rounded-full flex items-center justify-center hover:bg-gray-100"
+            >
+              <img
+                src="../img/drinks.png"
+                alt="Drinks"
+                class="w-7 h-7 md:w-9 md:h-9 object-contain"
+              />
+            </div>
+          </div>
+          <div
+            data-category="cake"
+            class="category-btn w-14 h-14 md:w-20 md:h-20 rounded-full border-[2px] border-transparent flex items-center justify-center flex-shrink-0 cursor-pointer hover:scale-105 transition-all"
+          >
+            <div
+              class="w-12 h-12 md:w-16 md:h-16 bg-white rounded-full flex items-center justify-center hover:bg-gray-100"
+            >
+              <img
+                src="../img/cake.png"
+                alt="Cake"
+                class="w-7 h-7 md:w-9 md:h-9 object-contain"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div
+          id="menu-items-container"
+          class="grid grid-cols-2 gap-4 md:gap-6 max-w-[650px] w-full mx-auto"
+        ></div>
+      </div>
+    </section>
+
+    <section
+      class="py-16 md:py-20 bg-white px-6 w-full flex flex-col items-center text-center"
+    >
+      <h2 class="text-xl md:text-2xl font-black uppercase mb-10 text-black">
+        CLIENTS REVIEW
+      </h2>
+      <img
+        src="../img/feedback5.png"
+        alt="Client"
+        class="w-14 h-14 rounded-full mx-auto mb-6 object-cover shadow-md"
+      />
+      <p
+        class="max-w-2xl mx-auto italic text-gray-700 text-[13px] md:text-[14px] mb-6 leading-relaxed"
+      >
+        " Etiam sapien sem at sagittis congue augue massa varius sodales sapien
+        undo tempus dolor egestas magna suscipit magna tempus aliquet porta
+        sodales augue suscipit luctus neque "
+      </p>
+      <p class="text-[11px] font-bold uppercase text-gray-500 tracking-wider">
+        Patrick Greenish
+      </p>
+    </section>
+
+    <section class="text-white py-12 px-6 w-full bg-[#be3b21]">
+      <div
+        class="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-center gap-8 lg:gap-16"
+      >
+        <img
+          src="../img/chef.png"
+          alt="Chef Pointing"
+          class="hidden md:block h-52 lg:h-64 object-contain drop-shadow-lg"
+        />
+        <div class="text-center w-full md:w-auto flex flex-col items-center">
+          <h2
+            class="font-black uppercase text-xl md:text-2xl mb-1 tracking-wide"
+          >
+            Let's Connect
+          </h2>
+          <p class="text-[12px] md:text-sm mb-6 font-medium">
+            and get a 10% off bill offers and invites
+          </p>
+          <form
+            class="flex items-center w-full max-w-[360px] md:max-w-[420px] bg-white p-1 rounded-sm shadow-md"
+          >
+            <input
+              type="email"
+              placeholder="YOUR EMAIL ADDRESS"
+              class="flex-grow px-4 text-[11px] font-medium text-gray-600 placeholder-gray-400 outline-none bg-transparent"
+            />
+            <button
+              type="submit"
+              class="bg-[#F2A93B] text-black font-bold text-[11px] px-6 py-3 rounded-sm uppercase hover:brightness-110 transition cursor-pointer"
+            >
+              Subscribe
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-white py-14 md:py-20 px-6 w-full">
+      <div class="max-w-4xl mx-auto flex flex-col items-center text-center">
+        <img
+          src="../img/LOGO.png"
+          alt="Get Pizza Logo"
+          class="h-10 md:h-12 mb-10"
+        />
+        <div
+          class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-16 text-[12px] text-gray-800 w-full"
+        >
+          <div class="flex flex-col items-center">
+            <h4 class="font-black uppercase mb-3 text-[13px]">ADDRESS</h4>
+            <p class="leading-relaxed font-medium">
+              570 8th Ave, New York, NY<br />10018 United States
+            </p>
+          </div>
+          <div class="flex flex-col items-center">
+            <h4 class="font-black uppercase mb-3 text-[13px]">BOOK A TABLE</h4>
+            <p class="leading-relaxed font-medium">
+              Dogfood Och Sliders Foodtruck.<br />Under Om Oss Kan Ni Lasa
+            </p>
+          </div>
+          <div class="flex flex-col items-center">
+            <h4 class="font-black uppercase mb-3 text-[13px]">OPENING HOURS</h4>
+            <p class="leading-relaxed font-medium">
+              Monday – Friday<br />10.00 AM – 11.00 PM
+            </p>
+          </div>
+        </div>
+        <p class="mt-12 font-bold text-[13px] tracking-wider text-[#be3b21]">
+          0123456987
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // Accordion logic
+        const accordionBtns = document.querySelectorAll(".accordion-btn");
+        accordionBtns.forEach((btn) => {
+          btn.addEventListener("click", function (e) {
+            const currentBtn = e.currentTarget,
+              content = currentBtn.nextElementSibling,
+              icon = currentBtn.querySelector("i"),
+              isOpen = !content.classList.contains("hidden");
+            accordionBtns.forEach((otherBtn) => {
+              otherBtn.nextElementSibling.classList.add("hidden");
+              if (otherBtn.querySelector("i"))
+                otherBtn
+                  .querySelector("i")
+                  .classList.replace("fa-chevron-up", "fa-chevron-down");
+            });
+            if (!isOpen) {
+              content.classList.remove("hidden");
+              if (icon)
+                icon.classList.replace("fa-chevron-down", "fa-chevron-up");
+            }
+          });
+        });
+
+        const menuData = {
+          pizza: [
+            {
+              name: "PROSCIUTTO PIZZA",
+              price: "$25.00",
+              rating: "★★★★★",
+              image: "../img/prosciutto.png",
+            },
+            {
+              name: "BARBECUE PIZZA",
+              price: "$25.00",
+              rating: "★★★★★",
+              image: "../img/bbq pizza.png",
+            },
+          ],
+          burger: [
+            {
+              name: "CHEESE BURGER",
+              price: "$15.00",
+              rating: "★★★★★",
+              image: "../img/CHEESE BURGER.png",
+            },
+            {
+              name: "CHEESE BURGER",
+              price: "$18.00",
+              rating: "★★★★★",
+              image: "../img/CHEESE BURGER.png",
+            },
+          ],
+          chicken: [
+            {
+              name: "FILLET WITH BREAD",
+              price: "$45.00",
+              rating: "★★★★★",
+              image: "../img/CHICKEN WITH BREAD.png",
+            },
+            {
+              name: "FILLET WITH BREAD",
+              price: "$58.00",
+              rating: "★★★★★",
+              image: "../img/CHICKEN WITH BREAD.png",
+            },
+          ],
+          drinks: [
+            {
+              name: "ORANGE DRINK",
+              price: "$10.00",
+              rating: "★★★★★",
+              image: "../img/ORANGE DRINK.png",
+            },
+            {
+              name: "ORANGE DRINK",
+              price: "$12.00",
+              rating: "★★★★★",
+              image: "../img/ORANGE DRINK.png",
+            },
+          ],
+          cake: [
+            {
+              name: "MUFFIN CAKE",
+              price: "$23.00",
+              rating: "★★★★★",
+              image: "../img/MUFFIN-CAKE.png",
+            },
+            {
+              name: "MUFFIN CAKE",
+              price: "$20.00",
+              rating: "★★★★★",
+              image: "../img/MUFFIN-CAKE.png",
+            },
+          ],
+        };
+
+        const categoryBtns = document.querySelectorAll(".category-btn");
+        const menuContainer = document.getElementById("menu-items-container");
+
+        function renderMenuItems(category) {
+          if (!menuData[category]) return;
+          menuContainer.innerHTML = menuData[category]
+            .map(
+              (item) => `
+            <div class="border border-white/20 rounded-xl p-4 md:p-6 flex flex-col items-center text-center transition hover:bg-white/5">
+              <div class="w-[80px] h-[80px] md:w-[120px] md:h-[120px] rounded-full border border-white/20 flex items-center justify-center mb-4">
+                <img src="${item.image}" alt="${item.name}" class="w-3/4 h-3/4 object-contain drop-shadow-md" />
+              </div>
+              <h3 class="font-bold text-[12px] md:text-[14px] uppercase mb-1 text-white tracking-wide">${item.name}</h3>
+              <p class="text-[13px] md:text-[14px] mb-1 font-bold text-white">${item.price}</p>
+              <div class="text-[#F2A93B] text-[10px] md:text-[11px] mb-5 tracking-widest">${item.rating}</div>
+              <a href="#" class="border border-[#be3b21] text-white/90 text-[10px] md:text-[11px] font-medium px-6 py-2 rounded-[4px] transition-colors hover:bg-[#be3b21]">Read more</a>
+            </div>
+          `,
+            )
+            .join("");
+        }
+
+        categoryBtns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            categoryBtns.forEach((b) => {
+              b.classList.remove("border-[#F2A93B]");
+              b.classList.add("border-transparent");
+            });
+            btn.classList.add("border-[#F2A93B]");
+            btn.classList.remove("border-transparent");
+            renderMenuItems(btn.getAttribute("data-category"));
+          });
+        });
+        categoryBtns[0].click();
+
+        document
+          .getElementById("mobile-menu-btn")
+          ?.addEventListener("click", () =>
+            document.getElementById("mobile-menu").classList.toggle("hidden"),
+          );
+      });
+    </script>
+  </body>
+</html>
